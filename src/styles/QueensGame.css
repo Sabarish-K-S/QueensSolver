@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Charm:wght@400;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+/* ::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+} */
+
+* {
+  scrollbar-width: none;
+}
+
+* {
+  -ms-overflow-style: none;
+}
+*{
+    margin: 0px;
+    padding: 0px;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(27, 26, 26);
+}
+.icon{
+    width: 85px;
+    height: 60px;
+    margin-bottom: clamp(0.625rem, 0.469rem + 0.781vw, 1.25rem);
+}
+.cell{
+    width: clamp(1.563rem, 1.172rem + 1.953vw, 3.125rem);
+    color: white;
+    display: flex;
+    font-size: clamp(0.625rem, 0.469rem + 0.781vw, 1.25rem);
+    justify-content: center;
+    align-items: center;
+    height: clamp(1.563rem, 1.172rem + 1.953vw, 3.125rem);
+    border: 1px solid rgb(250, 242, 242);
+    background-color: transparent;
+}
+.divCell{
+    width: clamp(1.563rem, 1.172rem + 1.953vw, 3.125rem);
+    color: white;
+    display: flex;
+    font-size: 2px;
+    justify-content: center;
+    align-items: center;
+    height: clamp(1.563rem, 1.172rem + 1.953vw, 3.125rem);
+    border: 1px solid rgb(250, 242, 242);
+    background-color: transparent;
+}
+.queen-icon{
+    width: clamp(0.875rem, 0.719rem + 0.781vw, 1.5rem);
+    height: clamp(0.875rem, 0.719rem + 0.781vw, 1.5rem);
+}
+.grid{
+    width: 100vw;
+}
+.row{
+    display: flex;
+    justify-content: center;
+}
+.buttons{
+    /* width: 100vw; */
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+.rowButton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: clamp(0.625rem, 0.469rem + 0.781vw, 1.25rem);
+}
+.rowButton h4{
+    font-family: "Roboto", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: 400;
+   font-style: normal;
+   font-variation-settings:
+    "wdth" 100;
+    font-size: clamp(0.813rem, 0.703rem + 0.547vw, 1.25rem);
+}
+.rowButton button{
+    width: clamp(1.563rem, 1.25rem + 1.563vw, 2.813rem);
+    height: clamp(1.875rem, 1.641rem + 1.172vw, 2.813rem);
+    font-size: clamp(0.938rem, 0.828rem + 0.547vw, 1.375rem);
+    background-color: rgb(70, 68, 68);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.num{
+    width: clamp(1.563rem, 1.25rem + 1.563vw, 2.813rem);
+    height: clamp(1.875rem, 1.641rem + 1.172vw, 2.813rem);
+    background-color: rgb(109, 108, 108);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Roboto", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: 350;
+   font-style: normal;
+   font-variation-settings:
+    "wdth" 100;
+    font-size: clamp(0.813rem, 0.719rem + 0.469vw, 1.188rem);
+}
+.btnContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+}
+.btnContainer button{
+    font-family: "Roboto", sans-serif;
+    font-variation-settings:
+    "wdth" 100;
+    font-style: normal;
+      font-optical-sizing: auto;
+    font-weight: 230;
+}
+
+.btninc{
+    border-top-right-radius: 7px;
+    border-bottom-right-radius: 7px;
+}
+.btndec{
+    border-top-left-radius: 7px;
+    border-bottom-left-radius: 7px;
+}
+.plate{
+    position: absolute;
+    top: clamp(3.125rem, 0.817rem + 4.808vw, 5.625rem);
+    right: clamp(0.938rem, -1.37rem + 4.808vw, 3.438rem);
+    display: none;
+}
+.solveBtn{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    cursor: pointer;
+}
+.mobilePlate{
+    margin-top: 30px;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+}
+@media screen and (min-width: 768px) {
+    .plate{
+        display: block;
+    }
+    .mobilePlate{
+        display: none;
+    }
+}

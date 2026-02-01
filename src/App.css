@@ -1,0 +1,10 @@
+
+.effect{
+    position: absolute;
+    z-index: -1;
+    top: 0px;
+    display: flex;
+    flex-wrap: wrap;
+    bottom: 0px;
+    max-height: 100vh;
+}

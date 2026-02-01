@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Charm:wght@400;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+   font-family: "Roboto", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: 250;
+   font-style: normal;
+   font-variation-settings:
+    "wdth" 100;
+    font-size: clamp(0.938rem, 0.88rem + 0.12vw, 1rem);
+}
+.colouricn{
+    width: clamp(0.938rem, 0.822rem + 0.24vw, 1.063rem);
+    height: clamp(0.938rem, 0.822rem + 0.24vw, 1.063rem);
+    border-radius: 50%;
+}
+.container{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width:clamp(10rem, 6.538rem + 7.212vw, 13.75rem);
+    height: clamp(26.25rem, 26.25rem + 0vw, 26.25rem);
+    background-color: rgba(54, 53, 53, 0.365);
+    border: 1px solid rgb(130, 119, 119);
+    border-radius: 7px;
+    color: white;
+    flex-wrap: wrap;
+}
+.wrapperCont{
+   display: flex;
+   justify-content: flex-end;
+   margin-top: 10px;
+   margin-left: 20px;
+}
+.wrapper{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 5px;
+    width: 160px;
+}
+
+@media screen and (max-width: 768px){
+    .container{
+        width: clamp(12.5rem, 10.625rem + 4.166vw, 13.75rem);
+    }
+}
