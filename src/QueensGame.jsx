@@ -94,8 +94,10 @@ const QueensGame = () => {
           </div>
         ))}
       </div><br/><br/><br/>
-      <div className='solveBtn' onClick={solveGame}>
-        <Button2/>
+      <div className='solveBtn'>
+        <div onClick={solveGame}>
+          <Button2/>
+        </div>
         {/* <Button3/> */}
       </div>
       <div className='mobilePlate'><ColourPlate/></div>
