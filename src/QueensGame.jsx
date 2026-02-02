@@ -93,7 +93,7 @@ const QueensGame = () => {
             ))}
           </div>
         ))}
-      </div><br/><br/><br/>
+      </div><br/><br/>
       <div className='solveBtn'>
         <div onClick={solveGame}>
           <Button2/>

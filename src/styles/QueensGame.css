@@ -58,7 +58,7 @@ body{
 }
 .grid{
     width: 100vw;
-    height: clamp(19.375rem, 15.513rem + 19.31vw, 36.875rem);
+    height: clamp(20rem, 16.276rem + 18.621vw, 36.875rem);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -66,7 +66,7 @@ body{
 }
 .row{
     flex-grow: 1;
-    width:clamp(19.375rem, 15.513rem + 19.31vw, 36.875rem);
+    width:clamp(20rem, 16.276rem + 18.621vw, 36.875rem);
     display: flex; 
 }
 .buttons{
