@@ -42,13 +42,13 @@ body{
     background-color: transparent;
 }
 .divCell{
-    width: clamp(1.563rem, 1.172rem + 1.953vw, 3.125rem);
+    flex: 1 1 0;
     color: white;
     display: flex;
     font-size: 2px;
     justify-content: center;
     align-items: center;
-    height: clamp(1.563rem, 1.172rem + 1.953vw, 3.125rem);
+    height: 100%;
     border: 1px solid rgb(250, 242, 242);
     background-color: transparent;
 }
