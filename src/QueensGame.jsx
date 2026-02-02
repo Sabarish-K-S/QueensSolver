@@ -10,8 +10,8 @@ import Solver from './Solver'
 import { GiChessQueen } from "react-icons/gi";
 
 const QueensGame = () => {
-  const [row, setRow] = useState(9)
-  const [col, setCol] = useState(9)
+  const [row, setRow] = useState(7)
+  const [col, setCol] = useState(7)
   const [board, setBoard] = useState([])
   const colours=['rgb(255,0,0)','rgb(255,165,0)','rgb(255,255,0)',
                  'rgb(255,0,127)','rgb(255,192,203)','rgb(165,42,42)',
@@ -98,7 +98,6 @@ const QueensGame = () => {
         <div onClick={solveGame}>
           <Button2/>
         </div>
-        {/* <Button3/> */}
       </div>
       <div className='mobilePlate'><ColourPlate/></div>
       <div className='plate'><ColourPlate/></div>

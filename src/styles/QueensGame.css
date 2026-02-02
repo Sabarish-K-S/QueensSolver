@@ -30,13 +30,14 @@ body{
     margin-bottom: clamp(0.625rem, 0.469rem + 0.781vw, 1.25rem);
 }
 .cell{
-    width: clamp(1.563rem, 1.172rem + 1.953vw, 3.125rem);
+    flex: 1 1 0;
+    min-width: 0;
     color: white;
     display: flex;
     font-size: clamp(0.625rem, 0.469rem + 0.781vw, 1.25rem);
     justify-content: center;
     align-items: center;
-    height: clamp(1.563rem, 1.172rem + 1.953vw, 3.125rem);
+    height: 100%;
     border: 1px solid rgb(250, 242, 242);
     background-color: transparent;
 }
@@ -57,13 +58,18 @@ body{
 }
 .grid{
     width: 100vw;
+    height: clamp(19.375rem, 15.513rem + 19.31vw, 36.875rem);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
 }
 .row{
-    display: flex;
-    justify-content: center;
+    flex-grow: 1;
+    width:clamp(19.375rem, 15.513rem + 19.31vw, 36.875rem);
+    display: flex; 
 }
 .buttons{
-    /* width: 100vw; */
     display: flex;
     justify-content: center;
     color: white;
