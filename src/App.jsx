@@ -4,16 +4,18 @@ import { BrowserRouter as Router,Routes,Route } from 'react-router-dom';
 import Home from './Home';
 import QueensGame from './QueensGame';
 import ParticleOrbitEffect from './components/lightswind/particle-orbit-effect'
+import SplashCursor from './components/SmokeEffect/Smoky';
 function App() {
   return (
      <>
      <div className='effect'>
-      <ParticleOrbitEffect 
+      {/* <ParticleOrbitEffect 
   particleCount={25}
   radius={25}
   intensity={1.9}
   colorRange={[6, 270]}
-  autoColors={true}/>
+  autoColors={true}/> */}
+  <SplashCursor/>
         </div> 
       <Router>
       <Routes>
