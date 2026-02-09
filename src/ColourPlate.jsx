@@ -2,7 +2,7 @@ import React from 'react'
 import './styles/ColourPlate.css'
 import { useState } from 'react'
 import { BiSolidRightArrow } from "react-icons/bi";
-
+//test
 
 const ColourPlate = () => {
   const [colours, setColours] = useState([
